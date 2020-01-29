@@ -2,6 +2,6 @@
 
 It is a Discord Bot made with python API
 
-### Prefix : "\"
+### Prefix : "\\"
 ### Help   : "\help"
 (thats it for now
